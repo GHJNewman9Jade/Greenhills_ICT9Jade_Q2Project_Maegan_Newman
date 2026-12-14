@@ -1,0 +1,157 @@
+
+/* General Design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    color: #222;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #092b55;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #ffd166;
+}
+
+/* Home Page Banner */
+.hero {
+    background-color: #1676b8;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* Other Page Headers */
+.page-header {
+    background-color: #1676b8;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-header h1 {
+    font-weight: bold;
+}
+
+/* Sections */
+.light-section {
+    background-color: #dceeff;
+}
+
+.info-card,
+.course-card,
+.form-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.info-card h4,
+.course-card h3 {
+    color: #092b55;
+    font-weight: bold;
+}
+
+.course-card {
+    border-top: 5px solid #1676b8;
+}
+
+.highlight-card {
+    border-top: 5px solid #ffd166;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+}
+
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #092b55;
+    border-color: #092b55;
+}
+
+.btn-primary:hover {
+    background-color: #1676b8;
+    border-color: #1676b8;
+}
+
+.btn-warning {
+    font-weight: bold;
+}
+
+/* Forms */
+.form-box {
+    max-width: 750px;
+    margin: auto;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #092b55;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Screen */
+@media screen and (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .page-header {
+        padding: 45px 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+} 
